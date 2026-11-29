@@ -9,6 +9,7 @@ This repository is organised by week/module
 * **`04-evaluation/`** - Homework 4: Evaluation Metrics for Classification
 * **`05-deployment`** - Homework 5: Deployment of Models
 * **`06-trees`** - Homework 6: Decision Trees and Ensemble Learning
+* **`08-deep learning`** - Homework 8: Neural Networks and Deep Learning Models
 
 ## Module Contents
 
@@ -52,6 +53,14 @@ This repository is organised by week/module
   * Decision Tree Learning and Tuning
   * Random Forest Classification and Regression
   * XGBoost Parameter Tuning
+
+### Module 8: Deep Learning for Image Classification
+* **Topics Covered:**
+  * Introduction to PyTorch
+  * Using pre-trained models (MobileNetV2)
+  * Understanding Convolutional Neural Networks (CNNs)
+  * Hyperparameter Tuning: Learning Rate Optimization
+  * Data Augmentation for Better Tuning
  
 ## Learning Log
 This repo serves as a means to track my progress as well as a summary of machine learning projects that I have completed throughout the course
