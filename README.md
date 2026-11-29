@@ -61,6 +61,17 @@ This repository is organised by week/module
   * Understanding Convolutional Neural Networks (CNNs)
   * Hyperparameter Tuning: Learning Rate Optimization
   * Data Augmentation for Better Tuning
+
+
+## Projects
+* **Midterm Project:**
+  * Created a prediction model to predict probability of an individual having Diabetes.
+  * Extensive EDA to understand data types and evaluate multi-collinearity.
+  * Used XGBoost, Random Forest and Logistic Regression to evaluate most suitable model for given dataset.
+  * **Training (`train.py`)**: Trains a RandomForest classifier on health data and saves the artifact.
+  * **Serving (`predict.py`)**: Exposes a FastAPI prediction endpoint using Pydantic validation.
+  * **Containerization (`Dockerfile`)**: Packages the application into a lightweight Docker container for reproducible deployments.
+  * Outlined instructions to allow users to replicate model and adjust parameters for their own use. 
  
 ## Learning Log
 This repo serves as a means to track my progress as well as a summary of machine learning projects that I have completed throughout the course
